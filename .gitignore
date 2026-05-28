@@ -1,0 +1,26 @@
+# Dependencies
+frontend/node_modules/
+backend/venv/
+
+# Build output
+frontend/dist/
+frontend/dist-ssr/
+
+# Local deployment/config state
+frontend/.vercel/
+
+# Logs and local env
+*.log
+*.local
+.env
+.env.*
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
